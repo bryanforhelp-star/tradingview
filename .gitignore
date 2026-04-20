@@ -15,3 +15,13 @@ Thumbs.db
 
 # Notes (personal)
 scratch.*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.egg-info/
+
+# Data (cached, large)
+data/
